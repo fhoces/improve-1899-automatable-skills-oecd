@@ -1,0 +1,33 @@
+FORM 1, frozen before any result: all O*NET-SOC codes (873)
+collapse=mean_importance
+group 47	share_high 22.2222
+group 45	share_high 20.0000
+group 51	share_high 26.3158
+group 53	share_high 18.5185
+range 18.5185 to 26.3158
+  group 51: ours 26.32  paper 26.30  diff +0.1%  PASS
+  group 47: ours 22.22  paper 23.08  diff -3.7%  FAIL
+  group 45: ours 20.00  paper 19.98  diff +0.1%  PASS
+  group 53: ours 18.52  paper 18.51  diff +0.0%  PASS
+  range (floor of min, ceiling of max): ours 18 to 27  abstract 18 to 27  PASS
+  range to the nearest whole number: ours 19 to 26; the paper's own bars give 19 to 26
+result by the frozen rule: MISS (all four bars must pass)
+SECONDARY Figure 5 high bars, 22 groups: 17 of 22 pass
+SECONDARY Figure 5 bottleneck bars, 22 groups: 16 of 22 pass
+
+FORM 2, chosen after the miss: only the O*NET-SOC codes ending in .00 (the only change)
+collapse=mean_importance
+group 47	share_high 23.0769
+group 45	share_high 20.0000
+group 51	share_high 26.3158
+group 53	share_high 18.5185
+range 18.5185 to 26.3158
+  group 51: ours 26.32  paper 26.30  diff +0.1%  PASS
+  group 47: ours 23.08  paper 23.08  diff -0.0%  PASS
+  group 45: ours 20.00  paper 19.98  diff +0.1%  PASS
+  group 53: ours 18.52  paper 18.51  diff +0.0%  PASS
+  range (floor of min, ceiling of max): ours 18 to 27  abstract 18 to 27  PASS
+  range to the nearest whole number: ours 19 to 26; the paper's own bars give 19 to 26
+result by the frozen rule: MATCH (all four bars must pass)
+SECONDARY Figure 5 high bars, 22 groups: 22 of 22 pass
+SECONDARY Figure 5 bottleneck bars, 22 groups: 20 of 22 pass

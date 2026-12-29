@@ -1,0 +1,10 @@
+__pycache__/
+*.pdf
+*.zip
+# the inputs: the paper and O*NET, downloaded by the reader (see improved/inputs/SOURCES.tsv)
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+# made by a run on the reader's machine: the expert means read off the paper's figures, and the bar-by-bar comparison
+# that repeats the paper's figure values row by row
+improved/out/**/item_ratings.tsv
+improved/out/**/checks_detail.txt

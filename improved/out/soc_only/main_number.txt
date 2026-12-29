@@ -1,0 +1,6 @@
+collapse=mean_importance
+group 47	share_high 23.0769
+group 45	share_high 20.0000
+group 51	share_high 26.3158
+group 53	share_high 18.5185
+range 18.5185 to 26.3158

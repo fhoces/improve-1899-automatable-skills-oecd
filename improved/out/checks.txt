@@ -1,0 +1,17 @@
+MAIN NUMBER: share of highly automatable items among important items, Figure 5, four groups at highest risk
+  group 51: ours 26.32  paper 26.30  diff +0.1%  PASS
+  group 47: ours 22.22  paper 23.08  diff -3.7%  FAIL
+  group 45: ours 20.00  paper 19.98  diff +0.1%  PASS
+  group 53: ours 18.52  paper 18.51  diff +0.0%  PASS
+  range (floor of min, ceiling of max): ours 18 to 27  abstract 18 to 27  PASS
+  range to the nearest whole number: ours 19 to 26; the paper's own bars give 19 to 26
+MAIN NUMBER: MISS (all four bars must pass)
+SECONDARY Figure 5 high bars, 22 groups: 17 of 22 pass
+SECONDARY Figure 5 bottleneck bars, 22 groups: 16 of 22 pass
+SECONDARY paragraph 44, high automatability items named for four groups
+  35: paper ['Information Ordering', 'Near Vision'] ours ['Information Ordering', 'Near Vision'] PASS
+  37: paper ['Near Vision', 'Static Strength'] ours ['Information Ordering', 'Near Vision', 'Static Strength'] FAIL
+  43: paper ['Information Ordering', 'Near Vision', 'Selective Attention'] ours ['Information Ordering', 'Near Vision', 'Selective Attention'] PASS
+  15: paper ['Information Ordering', 'Near Vision', 'Number Facility', 'Selective Attention'] ours ['Information Ordering', 'Near Vision', 'Number Facility', 'Selective Attention'] PASS
+SECONDARY Figure 3 degree of automatability, 22 groups (within 4 percent and same first decimal): 7 of 22 pass
+  four highest groups: ours ['47', '45', '51', '53'] paper ['47', '45', '51', '53']; same order of all 22: False

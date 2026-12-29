@@ -1,0 +1,23 @@
+group	n_codes	n_important	share_high	share_bottleneck	high_items	bottleneck_items
+11	30	39	5.1282	23.0769	Information Ordering; Near Vision	Active Learning; Active Listening; Complex Problem Solving; Management of Personnel Resources; Negotiation; Originality; Persuasion; Service Orientation; Social Perceptiveness
+13	29	32	9.3750	21.8750	Information Ordering; Near Vision; Number Facility	Active Learning; Active Listening; Complex Problem Solving; Negotiation; Persuasion; Service Orientation; Social Perceptiveness
+15	16	34	11.7647	11.7647	Information Ordering; Near Vision; Number Facility; Selective Attention	Active Learning; Active Listening; Complex Problem Solving; Originality
+17	32	40	10.0000	12.5000	Information Ordering; Near Vision; Number Facility; Selective Attention	Active Learning; Active Listening; Complex Problem Solving; Originality; Social Perceptiveness
+19	41	38	10.5263	13.1579	Information Ordering; Near Vision; Number Facility; Selective Attention	Active Learning; Active Listening; Complex Problem Solving; Originality; Social Perceptiveness
+21	14	37	8.1081	24.3243	Information Ordering; Near Vision; Selective Attention	Active Learning; Active Listening; Assisting and Caring for Others; Complex Problem Solving; Negotiation; Originality; Persuasion; Service Orientation; Social Perceptiveness
+23	7	27	7.4074	22.2222	Information Ordering; Near Vision	Active Learning; Active Listening; Complex Problem Solving; Negotiation; Persuasion; Social Perceptiveness
+25	56	32	6.2500	21.8750	Information Ordering; Near Vision	Active Learning; Active Listening; Assisting and Caring for Others; Complex Problem Solving; Originality; Service Orientation; Social Perceptiveness
+27	34	29	10.3448	17.2414	Information Ordering; Near Vision; Selective Attention	Active Learning; Active Listening; Complex Problem Solving; Originality; Social Perceptiveness
+29	56	35	8.5714	17.1429	Information Ordering; Near Vision; Selective Attention	Active Learning; Active Listening; Assisting and Caring for Others; Complex Problem Solving; Service Orientation; Social Perceptiveness
+31	17	22	9.0909	18.1818	Information Ordering; Near Vision	Active Listening; Assisting and Caring for Others; Service Orientation; Social Perceptiveness
+33	20	31	9.6774	19.3548	Information Ordering; Near Vision; Selective Attention	Active Learning; Active Listening; Assisting and Caring for Others; Complex Problem Solving; Service Orientation; Social Perceptiveness
+35	15	14	14.2857	28.5714	Information Ordering; Near Vision	Active Listening; Assisting and Caring for Others; Service Orientation; Social Perceptiveness
+37	8	22	13.6364	9.0909	Information Ordering; Near Vision; Static Strength	Active Listening; Assisting and Caring for Others
+39	28	17	5.8824	23.5294	Near Vision	Active Listening; Assisting and Caring for Others; Service Orientation; Social Perceptiveness
+41	20	24	8.3333	20.8333	Information Ordering; Near Vision	Active Listening; Negotiation; Persuasion; Service Orientation; Social Perceptiveness
+43	50	22	13.6364	13.6364	Information Ordering; Near Vision; Selective Attention	Active Listening; Service Orientation; Social Perceptiveness
+45	12	20	20.0000	5.0000	Control Precision; Information Ordering; Near Vision; Operations Monitoring	Active Listening
+47	57	26	23.0769	3.8462	Control Precision; Information Ordering; Near Vision; Operations Monitoring; Selective Attention; Static Strength	Active Listening
+49	49	35	14.2857	8.5714	Control Precision; Information Ordering; Near Vision; Operations Monitoring; Selective Attention	Active Listening; Complex Problem Solving; Repairing
+51	100	19	26.3158	5.2632	Control Precision; Information Ordering; Near Vision; Operations Monitoring; Selective Attention	Active Listening
+53	43	27	18.5185	3.7037	Control Precision; Information Ordering; Near Vision; Operations Monitoring; Selective Attention	Active Listening

@@ -1,0 +1,16 @@
+switch	value	place in the paper	why
+ONET release	26.2 (February 2022), importance scale IM	Box 1, PDF page 22	named by the paper
+item means	read off Figures 1 and 2 (centre of the mean marker)	Figures 1 and 2, PDF pages 28 and 29	the experts' answers are not published; the figures are the only printed source
+READ_TOLERANCE	0.01	paragraph 29 (15 highly automatable, 13 bottleneck items); blue boxes of Figures 1 and 2	two markers (Information Ordering, Explosive Strength) read at 3.4999; added after the first run stopped at the item count, before any share was computed
+ITEMS	92 items with an O*NET importance: 35 skills, 52 abilities, 4 work activities, Fine Arts	paragraphs 18 and 25; paragraph 44 names a work activity among bottleneck items	the five digital items and the work context item have no importance value
+ALIASES	"Provide Consultation and Advice" = O*NET "Providing Consultation and Advice to Others"	Figure 1	wording of the figure label
+duplicate name	"Mathematics" is the skill, not the knowledge area	Box 1 (35 skills)	the name exists in both O*NET files
+HIGH_CUT	mean >= 3.5	paragraph 22	stated
+BOTTLENECK_CUT	mean <= 1	paragraph 22	stated
+IMPORTANT	raw importance strictly above 3	Figure 5 note; paragraph 27	stated
+OCCUPATIONS	all O*NET-SOC codes with importance values (873), no employment weights	not stated	Figure 5 is built from O*NET only; the codes ending in .00 alone ("soc_only") were found after the miss by the second check: the form chosen after the miss (all four bars match), which carries the level by the census rule on such forms
+GROUP_DIGITS	SOC major group = first two digits of the code	Figure 5 note, "SOC 2 digits"	standard SOC structure
+COLLAPSE	mean importance per item over the codes of a group, then the share of important items	not stated (Figure 5 note); paragraph 44 implies one list of important items per group	frozen before any result; two alternatives run as diagnostics only
+SHARE_WEIGHTED	no: a count of items	paragraph 27; Figure 5 note	"share of important items"
+Recommend Suppress	ignored, all values kept	not stated	the paper says nothing
+Figure 3 (secondary)	importance standardised to sum to 100 within each code, mean over codes of a group	paragraph 24, equation (2)	secondary check only

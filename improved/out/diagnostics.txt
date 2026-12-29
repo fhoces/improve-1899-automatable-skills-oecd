@@ -1,0 +1,11 @@
+collapse mean_importance: four groups {'51': 26.32, '47': 22.22, '45': 20.0, '53': 18.52}; high bars passing 17 of 22
+collapse mean_share: four groups {'51': 28.52, '47': 22.12, '45': 21.84, '53': 21.63}; high bars passing 1 of 22
+collapse soc6_then_mean: four groups {'51': 26.32, '47': 23.08, '45': 20.0, '53': 17.86}; high bars passing 18 of 22
+occupations soc_only (codes ending in .00), collapse mean_importance: four groups {'51': 26.32, '47': 23.08, '45': 20.0, '53': 18.52}; high bars passing 22 of 22; bottleneck bars passing 20 of 22
+group 47: items with mean importance in (2.9, 3.1): Time Management 2.926; Category Flexibility 2.934; Judgment and Decision Making 2.940; Speech Clarity 2.973; Depth Perception 2.975; Speaking 3.015; Operation and Control 3.030; Selective Attention 3.034 [high]; Speech Recognition 3.034; Inductive Reasoning 3.037; Far Vision 3.039; Coordination 3.040; Operations Monitoring 3.070 [high]; Scheduling Work and Activities 3.076; Monitoring 3.078; Static Strength 3.096 [high]
+group 11: items with mean importance in (2.9, 3.1): Management of Financial Resources 2.923; Mathematics 2.956; Flexibility of Closure 2.981; Number Facility 2.984 [high]; Selective Attention 3.015 [high]; Mathematical Reasoning 3.064
+group 15: items with mean importance in (2.9, 3.1): Instructing 2.919; Learning Strategies 2.952; Social Perceptiveness 2.971 [bottleneck]; Selective Attention 3.048 [high]; Number Facility 3.084 [high]; Flexibility of Closure 3.086; Coordination 3.093
+group 29: items with mean importance in (2.9, 3.1): Far Vision 2.918; Systems Analysis 2.925; Originality 2.977 [bottleneck]; Perceptual Speed 2.990; Persuasion 3.005 [bottleneck]; Finger Dexterity 3.019; Science 3.052
+group 41: items with mean importance in (2.9, 3.1): Active Learning 2.909 [bottleneck]; Complex Problem Solving 2.931 [bottleneck]; Category Flexibility 2.937; Scheduling Work and Activities 2.983; Monitoring 3.001; Time Management 3.015; Writing 3.074; Inductive Reasoning 3.076; Judgment and Decision Making 3.080; Information Ordering 3.096 [high]
+Figure 3 with importance minus 0: 7 of 22 pass; 47 ours 2.350 paper 2.613; 21 ours 2.126 paper 2.024
+Figure 3 with importance minus 1: 3 of 22 pass; 47 ours 2.380 paper 2.613; 21 ours 2.010 paper 2.024

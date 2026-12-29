@@ -1,0 +1,8 @@
+frozen build: main bars passing 3 of 4, all high bars 17 of 22
+important >= 3 instead of > 3 (wrong filter): main bars passing 3 of 4, all high bars 16 of 22: CAUGHT
+high cut 3.0 instead of 3.5 (wrong filter): stopped: AssertionError flags differ from the blue boxes: CAUGHT
+share weighted by importance instead of a count (wrong weight): main bars passing 2 of 4, all high bars 11 of 22: CAUGHT
+mean of shares over codes (wrong aggregation): main bars passing 0 of 4, all high bars 1 of 22: CAUGHT
+groups by the first digit of the code (wrong merge key): stopped: KeyError "None of [Index(['47', '45', '51', '53'], dtype='object', name='group')] are in the [index]": CAUGHT
+item ratings joined to the wrong item (wrong merge key): main bars passing 0 of 4, all high bars 1 of 22: CAUGHT
+ALL PLANTED ERRORS CAUGHT
