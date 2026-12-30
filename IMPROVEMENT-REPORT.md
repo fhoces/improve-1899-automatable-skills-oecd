@@ -57,3 +57,7 @@ Python 3.11 with PyMuPDF 1.27 and pandas 2.2. From the folder `improved/`, with 
 - `improved/test/`: the reader of the paper's Figure 3 and Figure 5 bars, the order of the Figure 5 groups as read from the rendered figure, the comparison, the planted errors, the diagnostics.
 - `improved/out/`: both forms in `main_number.txt`; for the frozen form, and in `soc_only/` for the form chosen after the miss: our Figure 5 and Figure 3 values, the main number, the checks (main number and counts), the planted errors, the diagnostics, the choices.
 - `improved/inputs/SOURCES.tsv`: the two inputs, their addresses and checksums.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
