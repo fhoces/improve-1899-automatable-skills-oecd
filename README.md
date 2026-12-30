@@ -9,7 +9,7 @@ paper's main result, the share of important skills and abilities that are highly
 (Figure 5; "18 to 27%" in the abstract), from the public O*NET 26.2 database and the experts' mean ratings as drawn in Figures 1 and 2 of the
 paper. In the form fixed before any result, three of the four groups match; Construction and Extraction gives 22.2 percent against 23.1, a miss.
 A form found after the miss, which keeps only the O*NET codes that are SOC occupations themselves, matches all four groups (23.1 for
-Construction and Extraction) and all 22 bars of the figure; by the census rule on such forms the study scores 6 of 7. Everything is in `improved/`. It holds none of the authors' materials and no input data.
+Construction and Extraction) and all 22 bars of the figure; by the census rule on such forms the study scores 5 of 6. Everything is in `improved/`. It holds none of the authors' materials and no input data.
 
 ## The expert ratings and the figures
 
