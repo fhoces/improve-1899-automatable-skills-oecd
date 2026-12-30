@@ -39,3 +39,5 @@ Python 3.11 with PyMuPDF 1.27 and pandas 2.2. Put the paper at `improved/inputs/
     python3 test/diagnostics.py inputs <scratch folder>
 
 See `improved/README.md` for the scripts.
+
+**30 December 2026.** The mark "form chosen after the miss" was dropped: under the census project's match rule since 29 December 2026 (within 10 percent of the printed number, same direction) the form fixed before the run matches on its own, and the level, 5 of 6, rests on it. The form found afterwards stays on record as a diagnostic. See the note of 30 December 2026 in the report.

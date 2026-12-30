@@ -6,7 +6,7 @@
 | Authors | Julie Lassébie and Glenda Quintini, 2022 |
 | Version used | OECD Social, Employment and Migration Working Papers No. 282, 9 December 2022, https://doi.org/10.1787/646aad77-en |
 | Census score before | 2 of 6: method described in detail; no code or data published |
-| Census score after | 5 of 6: the chain runs from public O*NET files and expert means read off the paper's figures; the form fixed before any result misses in one of four occupation groups, and a form chosen after the miss, which changes only the O*NET occupations that enter, matches all four; marks "expert ratings read off a figure; form chosen after the miss" |
+| Census score after | 5 of 6: the chain runs from public O*NET files and expert means read off the paper's figures; under the 10 percent match rule the form fixed before any result matches in all four occupation groups (notes of 29 and 30 December 2026 below), and a form chosen afterwards gives the printed bars; mark "expert ratings read off a figure" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 6.52 dollars at API list prices: 2.93 for the searches, the code and its checks and 3.59 for the second check and this repository |
@@ -61,3 +61,7 @@ Python 3.11 with PyMuPDF 1.27 and pandas 2.2. From the folder `improved/`, with 
 ## Note of 29 December 2026: the 10 percent match rule
 
 On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
+
+## Note of 30 December 2026: the mark "form chosen after the miss" dropped
+
+On 30 December 2026 the project lead dropped the mark "form chosen after the miss" for this study. Under the census project's match rule in force since 29 December 2026 (within 10 percent of the printed number, same direction; rules stated earlier in this file are those of their date) the form fixed before the run matches on its own: all four occupation groups lie within 10 percent of the printed bars, the farthest being Construction and Extraction at 22.2 percent against 23.1. The level rests on that form. The form that keeps only the O*NET codes that are standard occupations (all four bars to the printed digits), chosen after the earlier miss, stays on record as a diagnostic. The level, 5 of 6, does not change.
